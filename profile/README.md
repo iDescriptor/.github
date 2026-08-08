@@ -1,5 +1,5 @@
 <p align="center" style="text-align: center">
-  <a href="https://github.com/iDescriptor/iDescriptor"><img src="https://github.com/iDescriptor/iDescriptor/blob/main/resources/repo/win-11-mica-dark.png" width="55%"></a><br/>
+  <a href="https://github.com/iDescriptor/iDescriptor"><img src="https://github.com/iDescriptor/iDescriptor/blob/main/resources/repo/win.dark.acrylic.png" width="55%"></a><br/>
 </p>
 
 <p align="center">
